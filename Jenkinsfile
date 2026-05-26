@@ -1,5 +1,5 @@
 pipeline{
-    agent{lable "SPC"}
+    agent{label "SPC"}
     triggers{
         pollSCM("* * * * *")
     }
