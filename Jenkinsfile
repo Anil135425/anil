@@ -6,8 +6,8 @@ pipeline{
     stages{
         stage("git checkout") {
             steps {
-                git url:'https://github.com/spring-projects/spring-petclinic.git',
-                branch:main
+                git url:'https://github.com/Anil135425/anil.git',
+                branch:master
              }
         }
         stage('build'){
