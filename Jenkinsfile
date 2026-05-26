@@ -1,5 +1,8 @@
 pipeline{
     agent{lable "SPC"}
+    triggers{
+        pollSCM("* * * * *")
+    }
     stages{
         stage("git checkout") {
             steps {
